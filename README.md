@@ -2,8 +2,6 @@
 
 Weekly operations analytics dashboard built with **MySQL 8.4**, **Power BI Desktop**, and **DAX** to track actual vs. planned spend, cost variance, incident counts, and budget anomalies.
 
-## Preview
-![Dashboard Preview](dashboard_preview.png)
 
 ## Key Features
 - Connected Power BI to a MySQL `weekly_ops` view.
