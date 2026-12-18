@@ -1,0 +1,7 @@
+event_date,operation_name,planned_cost,actual_cost,planned_attendance,actual_attendance,incidents
+2026-10-05,Ticketing,1200,1180,1000,980,1
+2026-10-05,Stage Setup,5000,6400,1000,980,3
+2026-10-05,Security,2500,2550,1000,980,0
+2026-10-12,Ticketing,1200,1220,1100,1090,0
+2026-10-12,Catering,3200,4100,1100,820,4
+2026-10-19,Parking,900,880,950,940,0
